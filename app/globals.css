@@ -164,3 +164,38 @@
     background: #f9fafb;
   }
 }
+
+/* Ensure proper scrolling and layout for React Native Web */
+html, body {
+  height: 100% !important;
+  overflow: visible !important;
+  overflow-x: hidden !important;
+  margin: 0;
+  padding: 0;
+}
+
+#__next, #root {
+  height: 100% !important;
+  overflow: visible !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+/* Ensure React Native Web containers don't block scroll */
+[data-react-native-web] {
+  height: auto !important;
+  overflow: visible !important;
+  flex: 1 !important;
+}
+
+/* Prevent any container from setting fixed heights that block scrolling */
+* {
+  box-sizing: border-box;
+}
+
+/* Ensure safe area is respected on web */
+@supports (padding: max(0px)) {
+  body {
+    padding-bottom: max(env(safe-area-inset-bottom), 12px);
+  }
+}

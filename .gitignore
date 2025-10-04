@@ -27,6 +27,12 @@ yarn-error.log*
 
 # local env files
 .env*.local
+.env
+.env.production
+
+# API keys
+apikey.txt
+fincoach-Accenture-master/apikey.txt
 
 # vercel
 .vercel
@@ -34,3 +40,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Google Cloud
+.gcloudignore
+gcp-credentials.json

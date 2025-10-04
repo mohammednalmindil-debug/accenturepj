@@ -66,6 +66,7 @@ export default function CatalystConsulting() {
               <Button
                 size="lg"
                 className="gap-2 bg-purple-600 hover:bg-purple-700 text-white shadow-xl shadow-purple-500/30 text-lg px-8 py-6"
+                onClick={() => window.location.href = '/home'}
               >
                 <Bot className="h-6 w-6" />
                 Try FinCoach Now
@@ -75,6 +76,7 @@ export default function CatalystConsulting() {
                 size="lg"
                 variant="outline"
                 className="gap-2 bg-white/10 border-white/30 text-white hover:bg-white/20 backdrop-blur-sm text-lg px-8 py-6"
+                onClick={() => window.location.href = '/home'}
               >
                 <LineChart className="h-6 w-6" />
                 View Demo
@@ -410,7 +412,11 @@ export default function CatalystConsulting() {
             </p>
 
             <div className="flex flex-wrap gap-4 justify-center">
-              <Button size="lg" className="gap-2 bg-white text-purple-900 hover:bg-purple-50">
+              <Button 
+                size="lg" 
+                className="gap-2 bg-white text-purple-900 hover:bg-purple-50"
+                onClick={() => window.location.href = '/home'}
+              >
                 <Bot className="h-5 w-5" />
                 Launch FinCoach
                 <ChevronRight className="h-5 w-5" />
@@ -419,6 +425,7 @@ export default function CatalystConsulting() {
                 size="lg"
                 variant="outline"
                 className="gap-2 border-white text-white hover:bg-white/10 bg-transparent"
+                onClick={() => window.location.href = '/home'}
               >
                 <LineChart className="h-5 w-5" />
                 Watch Demo Video

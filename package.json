@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "build:fincoach": "cd fincoach-Accenture-master && npm run build && cd .. && Copy-Item -Recurse -Force fincoach-Accenture-master/dist public/fincoach-Accenture-master",
+    "gcp:deploy": "gcloud app deploy"
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.2.3",
@@ -22,12 +24,12 @@
     "tailwindcss-animate": "^1.0.7"
   },
   "devDependencies": {
-    "@types/node": "^20",
-    "@types/react": "^18",
+    "@types/node": "20.19.19",
+    "@types/react": "18.3.25",
     "@types/react-dom": "^18",
     "autoprefixer": "^10.4.21",
     "postcss": "^8.5.6",
     "tailwindcss": "^3.4.18",
-    "typescript": "^5"
+    "typescript": "5.9.3"
   }
 }
